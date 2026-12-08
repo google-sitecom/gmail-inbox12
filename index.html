@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Security Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>🛡️ Cookie Security Lab</h2>
+        <span>LOCAL SECURITY EXPERIMENT</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Explore Browser Cookies</h1>
+            <p>
+                Learn how authentication sessions work
+                and how websites protect them.
+            </p>
+        </section>
+
+        <section class="panel" id="loginPanel">
+            <h2>Test Login</h2>
+            <p>Use the fictional lab credentials.</p>
+
+            <form id="loginForm">
+                <label>Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter test username"
+                    required
+                >
+
+                <label>Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter test password"
+                    required
+                >
+
+                <button type="submit">Sign In</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="panel dashboard" id="dashboard" hidden>
+            <h2>Session Dashboard</h2>
+
+            <p>Welcome, <strong id="loggedUser"></strong>!</p>
+
+            <div class="status">
+                <span>Authentication status</span>
+                <strong id="authStatus">Checking...</strong>
+            </div>
+
+            <div class="cookie-info">
+                <h3>Your session cookie</h3>
+                <p>Name: <strong>lab.sid</strong></p>
+                <p>HttpOnly: <strong>Enabled</strong></p>
+                <p>SameSite: <strong>Strict</strong></p>
+                <p>Secure: <strong>Disabled (localhost only)</strong></p>
+            </div>
+
+            <button id="logoutButton" class="logout">
+                Destroy Session / Logout
+            </button>
+        </section>
+
+        <section class="panel">
+            <h2>Cookie Security Concepts</h2>
+
+            <div class="concept">
+                <h3>HttpOnly</h3>
+                <p>Stops JavaScript from reading the protected cookie.</p>
+            </div>
+
+            <div class="concept">
+                <h3>SameSite</h3>
+                <p>Controls when browsers send cookies across sites.</p>
+            </div>
+
+            <div class="concept">
+                <h3>Session Management</h3>
+                <p>Allows a server to recognize an authenticated user.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Cookie Security Lab · Educational project
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
