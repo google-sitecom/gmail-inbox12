@@ -1,0 +1,384 @@
+
+/* =========================================
+   COOKIE SECURITY LAB
+   MAIN STYLESHEET
+========================================= */
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #080f1e;
+    --surface: #111c30;
+    --surface-light: #192740;
+    --primary: #2684ff;
+    --primary-hover: #1269dc;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #26364f;
+    --success: #22c55e;
+    --danger: #ef4444;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+    width: 100%;
+    min-height: 75px;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0c1729;
+    border-bottom: 1px solid var(--border);
+}
+
+header h2 {
+    font-size: 21px;
+    font-weight: 700;
+    color: white;
+}
+
+header span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--success);
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+main {
+    width: 90%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 45px 0;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    text-align: center;
+    padding: 35px 15px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(28px, 5vw, 43px);
+    margin-bottom: 12px;
+    color: white;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 550px;
+    margin: auto;
+}
+
+/* =========================================
+   PANELS
+========================================= */
+
+.panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.panel h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.panel > p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   LOGIN FORM
+========================================= */
+
+#loginForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#loginForm label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #cbd5e1;
+    margin-top: 8px;
+}
+
+#loginForm input {
+    width: 100%;
+    padding: 14px;
+    background: #0a1425;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#loginForm input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(38, 132, 255, 0.12);
+}
+
+#loginForm input::placeholder {
+    color: #64748b;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 20px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+#loginForm button {
+    margin-top: 15px;
+}
+
+button:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.logout {
+    background: #dc3545;
+    margin-top: 22px;
+}
+
+.logout:hover {
+    background: #b91c1c;
+}
+
+/* =========================================
+   MESSAGES
+========================================= */
+
+#message {
+    margin-top: 16px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.message-success {
+    color: var(--success);
+}
+
+.message-error {
+    color: var(--danger);
+}
+
+/* =========================================
+   DASHBOARD
+========================================= */
+
+.dashboard {
+    border-color: rgba(34, 197, 94, 0.3);
+}
+
+.dashboard > p {
+    margin-top: 12px;
+    color: var(--muted);
+}
+
+#loggedUser {
+    color: var(--success);
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px;
+    margin-top: 22px;
+    border-radius: 9px;
+    background: var(--surface-light);
+    font-size: 14px;
+}
+
+#authStatus {
+    color: var(--success);
+}
+
+/* =========================================
+   COOKIE INFORMATION
+========================================= */
+
+.cookie-info {
+    background: #0a1425;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.cookie-info h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: var(--primary);
+}
+
+.cookie-info p {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.cookie-info p:last-child {
+    border-bottom: none;
+}
+
+.cookie-info strong {
+    color: var(--success);
+}
+
+/* =========================================
+   SECURITY CONCEPTS
+========================================= */
+
+.concept {
+    background: var(--surface-light);
+    padding: 18px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    margin-top: 15px;
+}
+
+.concept h3 {
+    color: var(--primary);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.concept p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 16px 5%;
+        flex-direction: column;
+        gap: 7px;
+        text-align: center;
+    }
+
+    header h2 {
+        font-size: 19px;
+    }
+
+    header span {
+        font-size: 9px;
+    }
+
+    main {
+        width: 92%;
+        padding: 25px 0;
+    }
+
+    .hero {
+        padding: 25px 5px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .panel {
+        padding: 20px;
+    }
+
+    .panel h2 {
+        font-size: 19px;
+    }
+
+    .status {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .cookie-info p {
+        font-size: 12px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+
